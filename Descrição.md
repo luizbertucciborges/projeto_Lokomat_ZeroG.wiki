@@ -13,4 +13,5 @@ Desenvolvido no Centro de Biomecânica Aplicada e Pesquisa de Reabilitação, em
 Disponível em: https://engineering.catholic.edu/biomedical/cabrr/labs/index.html
 
 **Processos**
+
 Será desenvolvido um algoritmo para inserir os parâmetros de exercício desses equipamentos para auxiliar o fisioterapeuta na utilização do mesmo. 
