@@ -1,6 +1,7 @@
 # **Descrição do projeto**
 
 **Equipamentos**
+
 1)Lokomat: 
 O Lokomat é o dispositivo de reabilitação robótica desenvolvido pela hacoma, ele fornece treinamento de movimento altamente repetitivo e fisiológico.O movimento fisiológico das extremidades inferiores é garantido pela interface do paciente ajustável individualmente. Além disso, os ângulos da articulação do quadril e do joelho podem ser ajustados durante o treinamento de acordo com as necessidades específicas do paciente.
 Disponível em: https://www.hocoma.com/us/solutions/lokomat/
